@@ -1,0 +1,14 @@
+{
+  "name": "nse-iv-engine",
+  "version": "1.0.0",
+  "description": "Implied volatility and Greeks engine for NSE options, with no-arbitrage validation of every cycle",
+  "license": "MIT",
+  "type": "commonjs",
+  "main": "calc-engine/engine.js",
+  "scripts": {
+    "test": "node tests/phase4Tests.js && node tests/validateTests.js && node tests/parityForwardTests.js && node tests/feedHealthTests.js && node tests/coreStalenessTests.js"
+  },
+  "optionalDependencies": {
+    "better-sqlite3": "^12.11.1"
+  }
+}
